@@ -166,6 +166,5 @@ Use Command Prompt activation (`.venv\Scripts\activate.bat`) or configure your P
 - Web search uses DuckDuckGo snippets; verify important claims against the linked pages.
 - Token budget is approximate and does not equal exact model billing tokens.
 - Free model availability, tool calling, context windows, and rate limits vary by model/provider.
-- This is an educational starter project, not a production security-reviewed system.
 
 Suggested next upgrades: ChromaDB + sentence-transformers, source-page fetching and citation verification, deterministic baseline comparison, structured evaluation, and a Streamlit UI.
